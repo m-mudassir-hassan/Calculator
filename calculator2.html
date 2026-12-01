@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="/CSS/calculator.css">
+    <title>Calculator</title>
+</head>
+
+<body class="bg-success mt-5 m">
+    <div class="container">
+        <div class="card mainCard  p-3 mx-5 h-5">
+            <h1 class="text-center">Calculater</h1>
+            <p class="text-center">Casio-100</p>
+            <input type="text" placeholder="0" class="form-control text-end bg-secondary text-light" id="input">
+            <div class="row mt-2">
+                <div class="col-6">
+                    <button class="btn btn-danger w-100" id="clear" data-value="0">C</button>
+                </div>
+                <div class="col-3">
+                    <button class="btn btn-outline-dark w-100 button" id="backspace">
+                        &leftarrow;
+                    </button>
+                </div>
+                <div class="col-3">
+                    <button class="btn btn-warning  w-100 op " id="div" data-value="/">&div;</button>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="col-3">
+                    <button class="btn btn-outline-dark w-100 digits button" id="one" data-value="1">
+                        1
+                    </button>
+                </div>
+                <div class="col-3">
+                    <button class="btn btn-outline-dark w-100 digits button" id="two" data-value="2">
+                        2
+                    </button>
+                </div>
+                <div class="col-3">
+                    <button class="btn btn-outline-dark w-100 digits  button" id="three" data-value="3" class="digits">
+                        3
+                    </button>
+                </div>
+                <div class="col-3">
+                    <button class="btn btn-warning  w-100 op" id="plus" data-value="+">
+                        +
+                    </button>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="col-3">
+                    <button class="btn btn-outline-dark w-100 digits button" id="four" data-value="4">
+                        4
+                    </button>
+                </div>
+                <div class="col-3">
+                    <button class="btn btn-outline-dark w-100 digits button" id="five" data-value="5">
+                        5
+                    </button>
+                </div>
+                <div class="col-3">
+                    <button class="btn btn-outline-dark w-100 digits button" id="six" data-value="6">
+                        6
+                    </button>
+                </div>
+                <div class="col-3">
+                    <button class="btn btn-warning  w-100 op" id="minus" data-value="-">
+                        -
+                    </button>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="col-3">
+                    <button class="btn btn-outline-dark w-100 op button" id="seven" data-value="7" data-value="x"
+                        class="digits">
+                        7
+                    </button>
+                </div>
+                <div class="col-3">
+                    <button class="btn btn-outline-dark w-100 digits button" id="eight" data-value="8">
+                        8
+                    </button>
+                </div>
+                <div class="col-3">
+                    <button class="btn btn-outline-dark w-100 digits button" id="nine" data-value="9">
+                        9
+                    </button>
+                </div>
+                <div class="col-3">
+                    <button class="btn btn-warning  w-100 op" id="multiply" data-value="x">
+                        x
+                    </button>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="col-6">
+                    <button class="btn btn-outline-dark w-100 digits button" id="zero" data-value="0">
+                        0
+                    </button>
+                </div>
+
+                <div class="col-3">
+                    <button class="btn btn-outline-dark w-100 digits button" id="dot" data-value=".">
+                        .
+                    </button>
+                </div>
+                <div class="col-3">
+                    <button class="btn  btn-warning  w-100" id="Answer">
+                        =
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script1.js"></script>
+</body>
+
+</html>
